@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Skin microbiome model"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
